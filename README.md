@@ -8,7 +8,7 @@
 **Multiple accounts, multiple proxies, zero hassle.**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://oneappdock.com/)
-[![Latest Release](https://img.shields.io/badge/Release-v1.3.4-7c3aed?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases)
+[![Latest Release](https://img.shields.io/badge/Release-v1.3.7-7c3aed?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases)
 [![Direct Website Download](https://img.shields.io/badge/Direct_Download-oneappdock.com-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oneappdock.com/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Certified-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ)
 [![APKPure](https://img.shields.io/badge/APKPure-Android%20v1.0.6-00ba7c?style=for-the-badge&logo=android&logoColor=white)](https://apkpure.com/oneappdock/com.oneappdock.app)
@@ -17,7 +17,7 @@
 
 ### 🌐 Direct Download from Official Website: [**oneappdock.com**](https://oneappdock.com/)
 
-[**Windows Installer (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Setup-1.3.4-x64.exe) &nbsp;•&nbsp; [**Windows Portable (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Portable-1.3.4-x64.exe) &nbsp;•&nbsp; [**macOS (Apple Silicon)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) &nbsp;•&nbsp; [**macOS (Intel)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) &nbsp;•&nbsp; [**Linux (.deb)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-amd64.deb) &nbsp;•&nbsp; [**Linux (.tar.gz)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) &nbsp;•&nbsp; [**Android APK**](https://apkpure.com/oneappdock/com.oneappdock.app)
+[**Windows Installer (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Setup-1.3.7-x64.exe) &nbsp;•&nbsp; [**Windows Portable (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Portable-1.3.7-x64.exe) &nbsp;•&nbsp; [**macOS (Apple Silicon)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) &nbsp;•&nbsp; [**macOS (Intel)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) &nbsp;•&nbsp; [**Linux (.deb)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-amd64.deb) &nbsp;•&nbsp; [**Linux (.tar.gz)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) &nbsp;•&nbsp; [**Android APK**](https://apkpure.com/oneappdock/com.oneappdock.app)
 
 </div>
 
@@ -53,25 +53,43 @@ Traditional web browsers enforce a **single global proxy** across all open windo
 
 <div align="center">
 
-### Unified Workspace & App Multi-Tasking
-<img src="assets/ms-store-screenshots/ms-store-4-workspace-apps.png" alt="OneAppDock Workspace Apps" width="850" />
+### All your accounts in one place
+<img src="assets/screenshots-1.3.7/01-all-accounts.png" alt="OneAppDock - All your accounts in one place" width="850" />
 
 <br/><br/>
 
-### Paired Split View & Tab Management
-*Keep reference documents, chat apps, and email side-by-side with adjustable split geometry.*
-<img src="assets/ms-store-screenshots/ms-store-6-split-view.png" alt="OneAppDock Split View" width="850" />
+### Add any app
+<img src="assets/screenshots-1.3.7/02-add-any-app.png" alt="OneAppDock - Add any app" width="850" />
 
 <br/><br/>
 
-### Granular Proxy Settings Dialog
-*Configure independent HTTP, HTTPS, or SOCKS5 proxies per account.*
-<img src="assets/ms-store-screenshots/ms-store-5-proxy-settings.png" alt="Per-Account Proxy Settings" width="850" />
+### Separate logins for every account
+<img src="assets/screenshots-1.3.7/03-separate-logins.png" alt="OneAppDock - Separate logins for every account" width="850" />
 
 <br/><br/>
 
-### High-Contrast Native Dark Mode & Layout Personalization
-<img src="assets/ms-store-screenshots/ms-store-7-dark-theme.png" alt="OneAppDock Dark Mode" width="850" />
+### A different proxy for every account
+<img src="assets/screenshots-1.3.7/04-proxy-per-account.png" alt="OneAppDock - A different proxy for every account" width="850" />
+
+<br/><br/>
+
+### Side-by-side tabs
+<img src="assets/screenshots-1.3.7/05-side-by-side-tabs.png" alt="OneAppDock - Side-by-side tabs" width="850" />
+
+<br/><br/>
+
+### Location and timezone per account
+<img src="assets/screenshots-1.3.7/06-location-and-timezone.png" alt="OneAppDock - Location and timezone per account" width="850" />
+
+<br/><br/>
+
+### Native notifications
+<img src="assets/screenshots-1.3.7/07-notifications.png" alt="OneAppDock - Native notifications" width="850" />
+
+<br/><br/>
+
+### Make it yours
+<img src="assets/screenshots-1.3.7/08-make-it-yours.png" alt="OneAppDock - Make it yours" width="850" />
 
 </div>
 
@@ -114,8 +132,9 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 
 | Platform | Package | Description | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows** | `OneAppDock-Setup-1.3.4-x64.exe` | Standard Windows x64 installer | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Setup-1.3.4-x64.exe) |
-| **Windows** | `OneAppDock-Portable-1.3.4-x64.exe` | Portable standalone executable | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Portable-1.3.4-x64.exe) |
+| **Windows** | `OneAppDock-Setup-1.3.7-x64.exe` | Standard Windows x64 installer | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Setup-1.3.7-x64.exe) |
+| **Windows** | `OneAppDock-Portable-1.3.7-x64.exe` | Portable standalone executable | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Portable-1.3.7-x64.exe) |
+| **Windows** | `OneAppDock-Setup-1.3.7-x64.msi` | MSI installer (for IT / silent installs) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Setup-1.3.7-x64.msi) |
 | **Windows** | Microsoft Store | Official Certified Store App | [Get from Microsoft](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ) |
 | **macOS** | `OneAppDock-1.3.4-mac-arm64.zip` | Apple Silicon (M1/M2/M3/M4) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) |
 | **macOS** | `OneAppDock-1.3.4-mac-x64.zip` | Intel Macs | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) |
@@ -123,7 +142,7 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 | **Linux** | `OneAppDock-1.3.4-linux-x64.tar.gz` | Universal Linux Tarball | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) |
 | **Linux** | `OneAppDock-1.3.4-linux-x64.zip` | Portable Linux Zip | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.zip) |
 | **Android** | APK Download (v1.0.6) | Mobile application | [Download APK](https://apkpure.com/oneappdock/com.oneappdock.app) |
-| **Media Kit** | `OneAppDock-Screenshots.zip` | Full high-res UI screenshots (`1440x960`) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Screenshots.zip) |
+| **Media Kit** | `OneAppDock-Screenshots-1.3.7.zip` | Full high-res UI screenshots (`1920x1080`) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.7/OneAppDock-Screenshots-1.3.7.zip) |
 
 ---
 
