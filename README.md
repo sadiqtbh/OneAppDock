@@ -7,15 +7,15 @@
 ### All Your Apps. One Dock.
 **Multiple accounts, multiple proxies, zero hassle.**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.oneappdock.com/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://oneappdock.com/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.3.4-7c3aed?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases)
-[![Direct Website Download](https://img.shields.io/badge/Direct_Download-www.oneappdock.com-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.oneappdock.com/)
+[![Direct Website Download](https://img.shields.io/badge/Direct_Download-oneappdock.com-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oneappdock.com/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Certified-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ)
 [![APKPure](https://img.shields.io/badge/APKPure-Android%20v1.0.6-00ba7c?style=for-the-badge&logo=android&logoColor=white)](https://apkpure.com/oneappdock/com.oneappdock.app)
 
 <br/>
 
-### 🌐 Direct Download from Official Website: [**www.oneappdock.com**](https://www.oneappdock.com/)
+### 🌐 Direct Download from Official Website: [**oneappdock.com**](https://oneappdock.com/)
 
 [**Windows Installer (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Setup-1.3.4-x64.exe) &nbsp;•&nbsp; [**Windows Portable (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-Portable-1.3.4-x64.exe) &nbsp;•&nbsp; [**macOS (Apple Silicon)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) &nbsp;•&nbsp; [**macOS (Intel)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) &nbsp;•&nbsp; [**Linux (.deb)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-amd64.deb) &nbsp;•&nbsp; [**Linux (.tar.gz)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) &nbsp;•&nbsp; [**Android APK**](https://apkpure.com/oneappdock/com.oneappdock.app)
 
@@ -110,7 +110,7 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 
 ## 📦 Multi-Platform Downloads
 
-> **Direct website downloads available at: [https://www.oneappdock.com/](https://www.oneappdock.com/)**
+> **Direct website downloads available at: [https://oneappdock.com/](https://oneappdock.com/)**
 
 | Platform | Package | Description | Download |
 | :--- | :--- | :--- | :--- |
@@ -130,10 +130,10 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 ## 👨‍💻 Author & Attribution
 
 Developed by **Yeasin Arafat Sadiq**  
-- Official Website: [https://www.oneappdock.com/](https://www.oneappdock.com/)
+- Official Website: [https://oneappdock.com/](https://oneappdock.com/)
 - Microsoft Store: [OneAppDock on Microsoft Store](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ)
 - APKPure: [OneAppDock on APKPure](https://apkpure.com/oneappdock/com.oneappdock.app)
-- Privacy Policy: [https://www.oneappdock.com/privacy](https://www.oneappdock.com/privacy)
+- Privacy Policy: [https://oneappdock.com/privacy](https://oneappdock.com/privacy)
 
 ---
 
