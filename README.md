@@ -54,42 +54,52 @@ Traditional web browsers enforce a **single global proxy** across all open windo
 <div align="center">
 
 ### All your accounts in one place
-<img src="assets/screenshots-1.3.7/01-all-accounts.png" alt="OneAppDock - All your accounts in one place" width="850" />
+<img src="assets/screenshots-1.5.0/01-all-accounts.png" alt="OneAppDock - All your accounts in one place" width="850" />
 
 <br/><br/>
 
 ### Add any app
-<img src="assets/screenshots-1.3.7/02-add-any-app.png" alt="OneAppDock - Add any app" width="850" />
+<img src="assets/screenshots-1.5.0/02-add-any-app.png" alt="OneAppDock - Add any app" width="850" />
+
+<br/><br/>
+
+### Messenger, Muse, Ads Manager and Meta Account tabs
+<img src="assets/screenshots-1.5.0/03-meta-tools.png" alt="OneAppDock - Messenger, Muse, Ads Manager and Meta Account tabs" width="850" />
+
+<br/><br/>
+
+### Google and Apple service tabs
+<img src="assets/screenshots-1.5.0/04-google-and-apple-tabs.png" alt="OneAppDock - Google and Apple service tabs" width="850" />
 
 <br/><br/>
 
 ### Separate logins for every account
-<img src="assets/screenshots-1.3.7/03-separate-logins.png" alt="OneAppDock - Separate logins for every account" width="850" />
+<img src="assets/screenshots-1.5.0/05-separate-logins.png" alt="OneAppDock - Separate logins for every account" width="850" />
 
 <br/><br/>
 
 ### A different proxy for every account
-<img src="assets/screenshots-1.3.7/04-proxy-per-account.png" alt="OneAppDock - A different proxy for every account" width="850" />
+<img src="assets/screenshots-1.5.0/06-proxy-per-account.png" alt="OneAppDock - A different proxy for every account" width="850" />
 
 <br/><br/>
 
 ### Side-by-side tabs
-<img src="assets/screenshots-1.3.7/05-side-by-side-tabs.png" alt="OneAppDock - Side-by-side tabs" width="850" />
+<img src="assets/screenshots-1.5.0/07-side-by-side-tabs.png" alt="OneAppDock - Side-by-side tabs" width="850" />
 
 <br/><br/>
 
 ### Location and timezone per account
-<img src="assets/screenshots-1.3.7/06-location-and-timezone.png" alt="OneAppDock - Location and timezone per account" width="850" />
+<img src="assets/screenshots-1.5.0/08-location-and-timezone.png" alt="OneAppDock - Location and timezone per account" width="850" />
 
 <br/><br/>
 
 ### Native notifications
-<img src="assets/screenshots-1.3.7/07-notifications.png" alt="OneAppDock - Native notifications" width="850" />
+<img src="assets/screenshots-1.5.0/09-notifications.png" alt="OneAppDock - Native notifications" width="850" />
 
 <br/><br/>
 
 ### Make it yours
-<img src="assets/screenshots-1.3.7/08-make-it-yours.png" alt="OneAppDock - Make it yours" width="850" />
+<img src="assets/screenshots-1.5.0/10-make-it-yours.png" alt="OneAppDock - Make it yours" width="850" />
 
 </div>
 
