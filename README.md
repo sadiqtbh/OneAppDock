@@ -8,7 +8,7 @@
 **Multiple accounts, multiple proxies, zero hassle.**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://oneappdock.com/)
-[![Latest Release](https://img.shields.io/badge/Release-v1.4.0-7c3aed?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases)
+[![Latest Release](https://img.shields.io/badge/Release-v1.5.0-7c3aed?style=for-the-badge&logo=github)](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases)
 [![Direct Website Download](https://img.shields.io/badge/Direct_Download-oneappdock.com-00C853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oneappdock.com/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Certified-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ)
 [![APKPure](https://img.shields.io/badge/APKPure-Android%20v1.0.6-00ba7c?style=for-the-badge&logo=android&logoColor=white)](https://apkpure.com/oneappdock/com.oneappdock.app)
@@ -17,7 +17,7 @@
 
 ### 🌐 Direct Download from Official Website: [**oneappdock.com**](https://oneappdock.com/)
 
-[**Windows Installer (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.4.0/OneAppDock-Setup-1.4.0-x64.exe) &nbsp;•&nbsp; [**Windows Portable (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.4.0/OneAppDock-Portable-1.4.0-x64.exe) &nbsp;•&nbsp; [**macOS (Apple Silicon)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) &nbsp;•&nbsp; [**macOS (Intel)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) &nbsp;•&nbsp; [**Linux (.deb)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-amd64.deb) &nbsp;•&nbsp; [**Linux (.tar.gz)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) &nbsp;•&nbsp; [**Android APK**](https://apkpure.com/oneappdock/com.oneappdock.app)
+[**Windows Installer (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.5.0/OneAppDock-Setup-1.5.0-x64.exe) &nbsp;•&nbsp; [**Windows Portable (.exe)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.5.0/OneAppDock-Portable-1.5.0-x64.exe) &nbsp;•&nbsp; [**macOS (Apple Silicon)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) &nbsp;•&nbsp; [**macOS (Intel)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) &nbsp;•&nbsp; [**Linux (.deb)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-amd64.deb) &nbsp;•&nbsp; [**Linux (.tar.gz)**](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-linux-x64.tar.gz) &nbsp;•&nbsp; [**Android APK**](https://apkpure.com/oneappdock/com.oneappdock.app)
 
 </div>
 
@@ -119,7 +119,7 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 - 🏠 **Universal Home Button**: Instant one-click return to service root (e.g. `facebook.com`, `mail.google.com`).
 - 🎙️ **Full WhatsApp Voice Support**: Dedicated media grants, audio device handler, unthrottled background playback, and conditional WebRTC UDP policy.
 - 🔔 **Native Windows Notification Focus**: Clicking notifications seamlessly restores and focuses OneAppDock.
-- 🧩 **Paired Service Tabs & Split View**: Group companion services together (e.g. Facebook & Messenger, Google & Calendar) and switch or split view with a single click.
+- 🧩 **Paired Service Tabs & Split View**: Related apps sit next to each account: Facebook with Messenger, Muse, Ads Manager and Meta Account; Google with Drive, Photos, Keep and Calendar; iCloud with Mail, Drive, Photos, Notes and Calendar. Switch between them or open up to 4 side by side.
 - ⚡ **Optimized Native Viewports**: Native window resizing updates bounds smoothly without tearing, flickering, or re-initializing sessions.
 - 🎨 **Deep UI Personalization**: Choose between top navigation and left sidebar dock layouts, enable dynamic colorful menus, or choose system / light / dark themes.
 - 🧹 **One-Click Privacy & Data Reset**: Clear all cached data, cookies, and profiles anytime in Settings > General with a single confirmation.
@@ -132,9 +132,9 @@ Experience the same power of isolated accounts, custom proxies, and instant dock
 
 | Platform | Package | Description | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows** | `OneAppDock-Setup-1.4.0-x64.exe` | Standard Windows x64 installer | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.4.0/OneAppDock-Setup-1.4.0-x64.exe) |
-| **Windows** | `OneAppDock-Portable-1.4.0-x64.exe` | Portable standalone executable | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.4.0/OneAppDock-Portable-1.4.0-x64.exe) |
-| **Windows** | `OneAppDock-Setup-1.4.0-x64.msi` | MSI installer (for IT / silent installs) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.4.0/OneAppDock-Setup-1.4.0-x64.msi) |
+| **Windows** | `OneAppDock-Setup-1.5.0-x64.exe` | Standard Windows x64 installer | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.5.0/OneAppDock-Setup-1.5.0-x64.exe) |
+| **Windows** | `OneAppDock-Portable-1.5.0-x64.exe` | Portable standalone executable | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.5.0/OneAppDock-Portable-1.5.0-x64.exe) |
+| **Windows** | `OneAppDock-Setup-1.5.0-x64.msi` | MSI installer (for IT / silent installs) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.5.0/OneAppDock-Setup-1.5.0-x64.msi) |
 | **Windows** | Microsoft Store | Official Certified Store App | [Get from Microsoft](https://apps.microsoft.com/detail/9nsz4xc8zwf3?hl=en-US&gl=BZ) |
 | **macOS** | `OneAppDock-1.3.4-mac-arm64.zip` | Apple Silicon (M1/M2/M3/M4) | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-arm64.zip) |
 | **macOS** | `OneAppDock-1.3.4-mac-x64.zip` | Intel Macs | [Download](https://github.com/sadiqtbh/OneAppDock-Multi-Platform-Version/releases/download/v1.3.4/OneAppDock-1.3.4-mac-x64.zip) |
