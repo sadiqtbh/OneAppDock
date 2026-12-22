@@ -2,7 +2,6 @@
 
 **Log out to log in, every day? All your web apps and multiple accounts in one dock — free, isolated per account, zero telemetry.**
 
-![OneAppDock demo](docs/demo.gif) <!-- SLOT: 6-10s GIF, switch accounts. No GIF = do not launch yet. -->
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Price: free](https://img.shields.io/badge/price-free-brightgreen)]()
 
