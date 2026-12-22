@@ -115,4 +115,11 @@ MIT — see [LICENSE](LICENSE). Third-party notices: [THIRD-PARTY-NOTICE.txt](TH
 
 Source: this repository. Issues and feedback welcome.
 
-Built by **Yeasin Arafat Sadiq**, software developer — https://sadiqtbh.dev · All apps: https://sadiqtbh.dev/apps
+---
+
+## 👨‍💻 Developer & Attribution
+
+Developed by **Yeasin Arafat Sadiq**  
+🌐 **Official Website**: [https://oneappdock.com](https://oneappdock.com)  
+👨‍💻 **Developer Portfolio**: [https://www.sadiqtbh.dev](https://www.sadiqtbh.dev)  
+🐙 **GitHub Profile**: [@sadiqtbh](https://github.com/sadiqtbh)
