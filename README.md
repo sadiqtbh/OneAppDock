@@ -30,6 +30,16 @@ npm run dist:mac   # macOS dmg/zip
 
 Microsoft Store AppX packaging: `node scripts/build-store.cjs` with Partner Center identity variables (`STORE_IDENTITY_NAME`, `STORE_PUBLISHER`, `STORE_PUBLISHER_DISPLAY_NAME`) set in your environment — never commit them.
 
+## Official links
+
+- Official website: https://oneappdock.com
+- Press kit: https://oneappdock.com/presskit
+- App page: https://sadiqtbh.dev/apps/oneappdock
+- Microsoft Store: https://apps.microsoft.com/detail/9nsz4xc8zwf3
+- APK.com (Android): https://oneappdock.apk.com
+- APKPure (Android): https://apkpure.com/oneappdock/com.oneappdock.app
+- Softonic (Android): https://oneappdock.en.softonic.com/android
+
 ## Privacy
 No account. No subscription. Zero telemetry.
 
