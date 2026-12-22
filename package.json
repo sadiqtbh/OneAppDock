@@ -1,0 +1,128 @@
+{
+  "name": "oneappdock-desktop",
+  "version": "1.3.4",
+  "description": "OneAppDock - Multiple accounts, multiple proxies, zero hassle.",
+  "author": "Yeasin Arafat Sadiq",
+  "private": true,
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/core.test.cjs",
+    "dist": "electron-builder --win nsis portable --x64",
+    "dist:win": "electron-builder --win nsis portable --x64",
+    "dist:linux": "electron-builder --linux AppImage deb tar.gz --x64",
+    "dist:mac": "electron-builder --mac dmg zip --x64 --arm64",
+    "dist:all": "electron-builder -mwl"
+  },
+  "dependencies": {
+    "proxy-chain": "3.0.1"
+  },
+  "devDependencies": {
+    "electron": "44.4.5",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.oneappdock.desktop",
+    "productName": "OneAppDock",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "README.md",
+      "THIRD-PARTY-NOTICE.txt"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "assets/app.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "OneAppDock-Setup-${version}-x64.exe",
+      "include": "build/installer.nsh",
+      "shortcutName": "OneAppDock"
+    },
+    "portable": {
+      "artifactName": "OneAppDock-Portable-${version}-x64.exe"
+    },
+    "mac": {
+      "icon": "build/icon.icns",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.productivity",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "OneAppDock requires microphone access for WhatsApp, Messenger, and voice calls.",
+        "NSCameraUsageDescription": "OneAppDock requires camera access for video calls."
+      },
+      "artifactName": "OneAppDock-${version}-mac-${arch}.${ext}"
+    },
+    "dmg": {
+      "title": "OneAppDock ${version}",
+      "contents": [
+        {
+          "x": 130,
+          "y": 220
+        },
+        {
+          "x": 410,
+          "y": 220,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    },
+    "linux": {
+      "icon": "build/icons",
+      "target": [
+        "AppImage",
+        "deb",
+        "tar.gz"
+      ],
+      "category": "Network;Chat;InstantMessaging;",
+      "synopsis": "Multiple accounts, multiple proxies, zero hassle.",
+      "description": "OneAppDock - Multi-account workspace with isolated sessions and separate proxy routing.",
+      "artifactName": "OneAppDock-${version}-linux-${arch}.${ext}"
+    },
+    "executableName": "OneAppDock",
+    "copyright": "Copyright © 2026 Yeasin Arafat Sadiq",
+    "extraResources": [
+      {
+        "from": "assets/app.ico",
+        "to": "app.ico"
+      },
+      {
+        "from": "assets/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "appx": {
+      "backgroundColor": "transparent",
+      "showNameOnTiles": false,
+      "displayName": "OneAppDock",
+      "applicationId": "OneAppDock",
+      "capabilities": [
+        "runFullTrust",
+        "microphone",
+        "webcam"
+      ],
+      "artifactName": "OneAppDock-${version}-x64.appx"
+    }
+  },
+  "homepage": "https://www.oneappdock.com"
+}

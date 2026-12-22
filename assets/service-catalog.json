@@ -1,0 +1,250 @@
+[
+  {
+    "id": "Gmail",
+    "name": "Gmail",
+    "url": "https://mail.google.com/",
+    "icon": "../assets/svgl/gmail.svg",
+    "source": "https://svgl.app/library/gmail.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Yahoo",
+    "name": "Yahoo Mail",
+    "url": "https://mail.yahoo.com/",
+    "icon": "../assets/svgl/yahoo.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@8/icons/yahoo.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "Proton Mail",
+    "name": "Proton Mail",
+    "url": "https://mail.proton.me/",
+    "icon": "../assets/svgl/proton-mail.svg",
+    "source": "https://svgl.app/library/protonmail.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Facebook",
+    "name": "Facebook",
+    "url": "https://www.facebook.com/",
+    "icon": "../assets/svgl/facebook.svg",
+    "source": "https://svgl.app/library/facebook-icon.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Instagram",
+    "name": "Instagram",
+    "url": "https://www.instagram.com/",
+    "icon": "../assets/svgl/instagram.svg",
+    "source": "https://svgl.app/library/instagram-icon.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "X",
+    "name": "X",
+    "url": "https://x.com/",
+    "icon": "../assets/svgl/x.svg",
+    "source": "https://svgl.app/library/x.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "LinkedIn",
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "icon": "../assets/svgl/linkedin.svg",
+    "source": "https://svgl.app/library/linkedin.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Android Messages",
+    "name": "Android Messages",
+    "url": "https://messages.google.com/web/",
+    "icon": "../assets/svgl/android-messages.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/googlemessages.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "AOL",
+    "name": "AOL",
+    "url": "https://mail.aol.com/",
+    "icon": "../assets/svgl/aol.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/aol.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "iCloud",
+    "name": "Apple iCloud",
+    "url": "https://www.icloud.com/mail/",
+    "icon": "../assets/svgl/icloud.svg",
+    "source": "https://svgl.app/library/apple.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "ChatGPT",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "icon": "../assets/svgl/chatgpt.svg",
+    "source": "https://svgl.app/library/openai.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Claude AI",
+    "name": "Claude AI",
+    "url": "https://claude.ai/",
+    "icon": "../assets/svgl/claude-ai.svg",
+    "source": "https://svgl.app/library/claude-ai-icon.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Discord",
+    "name": "Discord",
+    "url": "https://discord.com/app",
+    "icon": "../assets/svgl/discord.svg",
+    "source": "https://svgl.app/library/discord.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Duolingo",
+    "name": "Duolingo",
+    "url": "https://www.duolingo.com/",
+    "icon": "../assets/svgl/duolingo.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/duolingo.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "Evernote",
+    "name": "Evernote",
+    "url": "https://www.evernote.com/client/web",
+    "icon": "../assets/svgl/evernote.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/evernote.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "Google",
+    "name": "Google",
+    "url": "https://mail.google.com/",
+    "icon": "../assets/svgl/google.svg",
+    "source": "https://svgl.app/library/google.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Microsoft",
+    "name": "Microsoft",
+    "url": "https://outlook.live.com/mail/",
+    "icon": "../assets/svgl/microsoft.svg",
+    "source": "https://svgl.app/library/microsoft.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Microsoft Teams",
+    "name": "Microsoft Teams",
+    "url": "https://teams.microsoft.com/",
+    "icon": "../assets/svgl/microsoft-teams.svg",
+    "source": "https://svgl.app/library/microsoft-teams.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Notion",
+    "name": "Notion",
+    "url": "https://www.notion.so/",
+    "icon": "../assets/svgl/notion.svg",
+    "source": "https://svgl.app/library/notion.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Outlook",
+    "name": "Outlook",
+    "url": "https://outlook.live.com/mail/",
+    "icon": "../assets/svgl/outlook.svg",
+    "source": "https://svgl.app/library/microsoft-outlook.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Pinterest",
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/",
+    "icon": "../assets/svgl/pinterest.svg",
+    "source": "https://svgl.app/library/pinterest.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Reddit",
+    "name": "Reddit",
+    "url": "https://www.reddit.com/",
+    "icon": "../assets/svgl/reddit.svg",
+    "source": "https://svgl.app/library/reddit.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Slack",
+    "name": "Slack",
+    "url": "https://app.slack.com/",
+    "icon": "../assets/svgl/slack.svg",
+    "source": "https://svgl.app/library/slack.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Snapchat",
+    "name": "Snapchat",
+    "url": "https://web.snapchat.com/",
+    "icon": "../assets/svgl/snapchat.svg",
+    "source": "https://svgl.app/library/snapchat.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Telegram",
+    "name": "Telegram",
+    "url": "https://web.telegram.org/",
+    "icon": "../assets/svgl/telegram.svg",
+    "source": "https://svgl.app/library/telegram.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "TikTok",
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/",
+    "icon": "../assets/svgl/tiktok.svg",
+    "source": "https://svgl.app/library/tiktok-icon-light.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Trello",
+    "name": "Trello",
+    "url": "https://trello.com/",
+    "icon": "../assets/svgl/trello.svg",
+    "source": "https://svgl.app/library/trello.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "WeChat",
+    "name": "WeChat",
+    "url": "https://web.wechat.com/",
+    "icon": "../assets/svgl/wechat.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11/icons/wechat.svg",
+    "provider": "Simple Icons"
+  },
+  {
+    "id": "WhatsApp",
+    "name": "WhatsApp",
+    "url": "https://web.whatsapp.com/",
+    "icon": "../assets/svgl/whatsapp.svg",
+    "source": "https://svgl.app/library/whatsapp-icon.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "YouTube",
+    "name": "YouTube",
+    "url": "https://www.youtube.com/",
+    "icon": "../assets/svgl/youtube.svg",
+    "source": "https://svgl.app/library/youtube.svg",
+    "provider": "SVGL"
+  },
+  {
+    "id": "Zoom",
+    "name": "Zoom",
+    "url": "https://app.zoom.us/wc/",
+    "icon": "../assets/svgl/zoom.svg",
+    "source": "https://svgl.app/library/zoom.svg",
+    "provider": "SVGL"
+  }
+]

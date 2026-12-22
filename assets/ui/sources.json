@@ -1,0 +1,146 @@
+{
+  "plus": {
+    "file": "plus.png",
+    "source": "User supplied Icons8 asset: icons8-add-48.png"
+  },
+  "globe": {
+    "file": "globe.png",
+    "source": "User supplied Icons8 asset: icons8-imac-settings-48.png"
+  },
+  "download": {
+    "file": "download.png",
+    "source": "User supplied Icons8 asset: icons8-downloads-48.png"
+  },
+  "loading": {
+    "file": "loading.gif",
+    "source": "User supplied Icons8 asset: icons8-loading.gif"
+  },
+  "user": {
+    "file": "user.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/user.png"
+  },
+  "paint": {
+    "file": "paint.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/paint-palette.png"
+  },
+  "gear": {
+    "file": "gear.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/settings.png"
+  },
+  "mail": {
+    "file": "mail.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/new-post.png"
+  },
+  "pin": {
+    "file": "pin.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/pin.png"
+  },
+  "bell": {
+    "file": "bell.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/bell.png"
+  },
+  "arrow": {
+    "file": "arrow.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/forward.png"
+  },
+  "back": {
+    "file": "back.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/back.png"
+  },
+  "layout": {
+    "file": "layout.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/split-vertical.png"
+  },
+  "info": {
+    "file": "info.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/info.png"
+  },
+  "close": {
+    "file": "close.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/delete-sign.png"
+  },
+  "help": {
+    "file": "help.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/help.png"
+  },
+  "sun": {
+    "file": "sun.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/sun.png"
+  },
+  "grid": {
+    "file": "grid.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/squared-menu.png"
+  },
+  "external": {
+    "file": "external.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/external-link.png"
+  },
+  "refresh": {
+    "file": "refresh.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/refresh.png"
+  },
+  "trash": {
+    "file": "trash.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/trash.png"
+  },
+  "chat": {
+    "file": "chat.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/chat.png"
+  },
+  "check": {
+    "file": "check.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/checkmark.png"
+  },
+  "key": {
+    "file": "key.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/key.png"
+  },
+  "reorder": {
+    "file": "reorder.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/sorting-arrows.png"
+  },
+  "up": {
+    "file": "up.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/chevron-up.png"
+  },
+  "eye": {
+    "file": "eye.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/visible.png"
+  },
+  "down": {
+    "file": "down.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/chevron-down.png"
+  },
+  "lock": {
+    "file": "lock.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/lock.png"
+  },
+  "clip": {
+    "file": "clip.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/attach.png"
+  },
+  "calendar": {
+    "file": "calendar.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/calendar.png"
+  },
+  "photo": {
+    "file": "photo.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/image.png"
+  },
+  "minus": {
+    "file": "minus.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/minus.png"
+  },
+  "note": {
+    "file": "note.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/note.png"
+  },
+  "people": {
+    "file": "people.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/groups.png"
+  },
+  "home": {
+    "file": "home.png",
+    "source": "https://img.icons8.com/fluency-systems-regular/48/home.png"
+  }
+}

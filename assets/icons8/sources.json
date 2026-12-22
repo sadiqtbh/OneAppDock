@@ -1,0 +1,62 @@
+{
+  "Gmail": {
+    "source": "https://img.icons8.com/fluency/48/gmail-new.png",
+    "data": "../assets/icons8/gmail.png",
+    "bytes": 1213
+  },
+  "Outlook": {
+    "source": "https://img.icons8.com/fluency/48/microsoft-outlook-2019.png",
+    "data": "../assets/icons8/outlook.png",
+    "bytes": 1724
+  },
+  "Microsoft": {
+    "source": "https://img.icons8.com/fluency/48/microsoft.png",
+    "data": "../assets/icons8/microsoft.png",
+    "bytes": 395
+  },
+  "Proton Mail": {
+    "source": "https://img.icons8.com/fluency/48/protonmail.png",
+    "data": "../assets/icons8/proton-mail.png",
+    "bytes": 1348
+  },
+  "Yahoo": {
+    "source": "https://img.icons8.com/color/48/yahoo.png",
+    "data": "../assets/icons8/yahoo.png",
+    "bytes": 824
+  },
+  "Facebook": {
+    "source": "https://img.icons8.com/fluency/48/facebook-new.png",
+    "data": "../assets/icons8/facebook.png",
+    "bytes": 1316
+  },
+  "Telegram": {
+    "source": "https://img.icons8.com/fluency/48/telegram-app.png",
+    "data": "../assets/icons8/telegram.png",
+    "bytes": 1670
+  },
+  "WhatsApp": {
+    "source": "https://img.icons8.com/fluency/48/whatsapp--v1.png",
+    "data": "../assets/icons8/whatsapp.png",
+    "bytes": 2589
+  },
+  "Notion": {
+    "source": "https://img.icons8.com/fluency/48/notion.png",
+    "data": "../assets/icons8/notion.png",
+    "bytes": 2489
+  },
+  "Evernote": {
+    "source": "https://img.icons8.com/fluency/48/evernote.png",
+    "data": "../assets/icons8/evernote.png",
+    "bytes": 1499
+  },
+  "ChatGPT": {
+    "source": "https://img.icons8.com/fluency/48/chatgpt.png",
+    "data": "../assets/icons8/chatgpt.png",
+    "bytes": 1696
+  },
+  "iCloud": {
+    "source": "https://img.icons8.com/fluency/48/icloud.png",
+    "data": "../assets/icons8/icloud.png",
+    "bytes": 1493
+  }
+}

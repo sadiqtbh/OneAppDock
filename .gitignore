@@ -1,0 +1,14 @@
+node_modules/
+release/
+release-final/
+release-store/
+test-results/
+*.pfx
+*.p12
+.env*
+__pycache__/
+*.key
+*.pem
+!tests/fixtures/*.md
+release*/
+.DS_Store

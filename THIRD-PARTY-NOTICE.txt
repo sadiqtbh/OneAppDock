@@ -1,0 +1,7 @@
+This software is developed by Yeasin Arafat Sadiq. OneAppDock is a third-party app. All product names, logos, and brands are the property of their respective owners. All company, product and service names used in this app are for identification purposes only. Use of these names, logos, and brands does not imply endorsement or affiliation. If there is any trademark or copyrights violation that does not follow within the Fair Use, please contact me and I will take immediate action. This app uses partly icons from Icons8 (https://icons8.com/).
+
+Messenger tab icon: https://img.icons8.com/fluency/48/facebook-messenger.png
+Windows 11 interface icon sources: assets/ui/sources.json
+Service logo sources: assets/icons8/sources.json
+
+Service vector logos sourced from https://svgl.app/ (25) and Simple Icons (6). Exact source URLs: assets/service-catalog.json. Apple parent brand icon identifies iCloud; OpenAI identifies ChatGPT. All marks belong to their owners.

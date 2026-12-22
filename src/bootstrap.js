@@ -1,0 +1,2 @@
+window.appReady=window.desktop.getState().then(data=>{if(data.locked){renderLocked();return;}sync(data);step=data.setupRequired?0:4;proxyId=accounts[0]?.id;if(!data.setupRequired&&data.launchAccount&&accounts.some(a=>a.id===data.launchAccount)){selected=data.launchAccount;step=4;}render();}).catch(error=>{document.querySelector('#app').textContent='Could not load your accounts: '+error.message});
+window.desktop.onLaunch(id=>{if(account(id)){selected=id;step=4;render();}});
