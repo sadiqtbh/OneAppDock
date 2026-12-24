@@ -2,7 +2,7 @@
 
 <img src="https://oneappdock.com/assets/press/oneappdock-icon.png" alt="OneAppDock icon" width="128" height="128" />
 
-# OneAppDock
+# [Open Source] OneAppDock
 
 **All your web apps and multiple accounts in one dock.**
 
