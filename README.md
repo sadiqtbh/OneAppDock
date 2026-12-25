@@ -2,7 +2,11 @@
 
 <img src="https://oneappdock.com/assets/press/oneappdock-icon.png" alt="OneAppDock icon" width="128" height="128" />
 
-# [Open Source] OneAppDock
+# OneAppDock
+
+> [!IMPORTANT]
+> **🌟 100% Open Source & Free** — the full source code is public in this repo under the [MIT license](LICENSE). If it helps you, [⭐ star this repo](https://github.com/sadiqtbh/OneAppDock/stargazers) — it really helps other people find it.
+
 
 **All your web apps and multiple accounts in one dock.**
 
